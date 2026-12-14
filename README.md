@@ -1,2 +1,2 @@
 # payments-ledger
-Projeto de estudo: ledger financeiro.
+API de ledger de pagamentos com partidas dobradas (Java 21 + Spring Boot 3).
